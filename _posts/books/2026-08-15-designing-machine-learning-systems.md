@@ -1194,3 +1194,11 @@ Best practices for feature engineering:
 > With a set of good features, we’ll move to the next part of the workflow: training ML models. Before we move on, I just want to reiterate that moving to modeling doesn’t mean we’re done with handling data or feature engineering. We are never done with data and features. In most real-world ML projects, the process of collecting data and feature engineering goes on as long as your models are in production. We need to use new, incoming data to continually improve models.
 
 ## Chapter 6. Model Development and Offline Evaluation
+
+> This is also the first step where I can see all the hard work I’ve put into data and feature engineering transformed into a system whose outputs (predictions) I can use to evaluate the success of my effort.
+
+> To build an ML model, we first need to select the ML model to build. There are so many ML algorithms out there, with more actively being developed. This chapter starts with six tips for selecting the best algorithms for your task.
+
+> The section that follows discusses different aspects of model development, such as debugging, experiment tracking and versioning, distributed training, and AutoML.
+
+> 
